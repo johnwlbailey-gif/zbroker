@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
+
+# Builds
+build/
+dist/
+*.exe
+*.zip
+*.spec
+
+# Secrets
+finnhub_key.txt
+
+# Databases
+*.db
